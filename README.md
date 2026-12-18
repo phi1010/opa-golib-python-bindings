@@ -6,7 +6,7 @@ ctypes wrapper.
 
 ## Build
 
-Requires Go >= 1.26 and Python >= 3.14.
+Requires Go >= 1.26 and Python >= 3.12.
 
 ```sh
 make build   # builds src/opa_bindings/libopabridge.so
